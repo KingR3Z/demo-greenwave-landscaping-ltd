@@ -30,8 +30,8 @@ export const client = {
   twitter: "",
 
   // Reviews
-  googleRating: "5.0",
-  reviewCount: "0",
+  googleRating: "5",
+  reviewCount: "6",
 
   // Services
   services: [
@@ -79,9 +79,12 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Kelly Jenkins", rating: 5, text: "We asked Greenwave Landscaping to repoint our patio and edging, and Jamie and the team were fantastic. They removed all of the old pointing, power-washed the entire patio, and repointed it beautifully. They worked efficiently and left …  ", date: "3 months ago" },
+    { name: "Bob Stone", rating: 5, text: "We had Greenwave in to remodel our back garden. From the very start, Jamie and his team were so helpful with ideas on how to make the most out of our space and the materials to use to get the look we wanted. The team was very friendly, …  ", date: "6 months ago" },
+    { name: "Euan Campbell", rating: 5, text: "Really Happy with the Landscaping work Jamie and the team at Greenwave completed for us in Long Ashton. Amazing attention to detail and very professional. Would recommend to anyone looking to transform their garden. ", date: "3 months ago" },
+    { name: "Joanne Young", rating: 5, text: "I am delighted with my transformed garden. I had made my own design to alter the very scruffy half of an old sloping garden and Jamie helped interpret some elements that I was struggling to place. We communicated well with flexibility on …  ", date: "2 years ago" },
+    { name: "Ingrid Franklin", rating: 5, text: "Great job by Jamie and the team turning our building site of a garden into a nice lawn and patio, with room for planting and a nice looking lean-to storage area. The garden now looks wonderful and is safe for little ones to play. Thank you Green wave", date: "2 years ago" },
+    { name: "Max Venn-Russell", rating: 5, text: "The Greenwave team were amazing from start to finish. Consistent communication and did such a great job with our garden. Would recommend them to anyone  ", date: "2 years ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
